@@ -21,19 +21,20 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/mcozcan/SystemPulse">SystemPulse</a></h3>
-      <p>Free native system monitor for macOS: CPU, memory, GPU, temperature, network, disk and battery in your menu bar,
-      plus disk cleanup, startup items and self-updates. Apple Silicon + Intel, also on Homebrew.</p>
-      <p>🇹🇷 Mac için ücretsiz sistem monitörü ve temizlik aracı.</p>
+      <h3>🍎 <a href="https://github.com/mcozcan/subtitle-translator-mac">Subtitle Translator for Mac</a></h3>
+      <p>Live on-screen subtitle translation for macOS: <b>series, movies, YouTube and games</b>. Apple Vision reads the subtitles,
+      Google Translate translates them into any language, and the translation appears right over the original. Self-updating.</p>
+      <p>🇹🇷 Mac için canlı altyazı çevirmeni: dizi, film ve oyun altyazılarını anında Türkçeye çevirir.</p>
       <p><img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
       <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" alt="macOS">
-      <a href="https://github.com/mcozcan/SystemPulse/releases"><img src="https://img.shields.io/github/downloads/mcozcan/SystemPulse/total?label=downloads" alt="Downloads"></a></p>
+      <img src="https://img.shields.io/badge/Vision%20OCR-7C83FF?logo=apple&logoColor=white" alt="Vision OCR">
+      <a href="https://github.com/mcozcan/subtitle-translator-mac/releases"><img src="https://img.shields.io/github/downloads/mcozcan/subtitle-translator-mac/total?label=downloads" alt="Downloads"></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/mcozcan/game-subtitle-translator">Game Subtitle Translator</a></h3>
-      <p>Live on-screen subtitle translation for <b>any</b> Windows game or video player: Windows OCR + Google Translate,
+      <h3>🪟 <a href="https://github.com/mcozcan/game-subtitle-translator">Subtitle Translator for Windows</a></h3>
+      <p>Live on-screen subtitle translation for Windows: <b>series, movies, videos and games</b>. Windows OCR + Google Translate,
       any target language, a modern settings window, region picker and one-click updates.</p>
-      <p>🇹🇷 Türkçe oyun çeviri programı: oyun altyazılarını oynarken anında Türkçeye çevirir.</p>
+      <p>🇹🇷 Türkçe altyazı çevirici: dizi, film ve oyun altyazılarını anında Türkçeye çevirir.</p>
       <p>
         <img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#">
         <img src="https://img.shields.io/badge/.NET%209-512BD4?logo=dotnet&logoColor=white" alt=".NET 9">
@@ -44,6 +45,15 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>📈 <a href="https://github.com/mcozcan/SystemPulse">SystemPulse</a></h3>
+      <p>Free native system monitor for macOS: CPU, memory, GPU, temperature, network, disk and battery in your menu bar,
+      plus disk cleanup, startup items and self-updates. Apple Silicon + Intel, also on Homebrew.</p>
+      <p>🇹🇷 Mac için ücretsiz sistem monitörü ve temizlik aracı.</p>
+      <p><img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
+      <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" alt="macOS">
+      <a href="https://github.com/mcozcan/SystemPulse/releases"><img src="https://img.shields.io/github/downloads/mcozcan/SystemPulse/total?label=downloads" alt="Downloads"></a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3>🌡️ <a href="https://github.com/mcozcan/Gamepower-HeatSync-ArrowFix">HeatSync ArrowFix</a></h3>
       <p>Fix for the GAMEPOWER HeatSync A-RGB LCD cooler: the arrows on the display follow the real CPU/GPU temperatures.</p>
       <p>🇹🇷 Oklar gerçek CPU/GPU sıcaklığına göre durur.</p>
@@ -51,6 +61,8 @@
       <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white" alt="Windows">
       <a href="https://github.com/mcozcan/Gamepower-HeatSync-ArrowFix/releases"><img src="https://img.shields.io/github/downloads/mcozcan/Gamepower-HeatSync-ArrowFix/total?label=downloads" alt="Downloads"></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🛡️ <a href="https://github.com/mcozcan/M.I.T.M-ATTACK-DEFENDER-BETA-VERSION-">M.I.T.M Attack Defender</a></h3>
       <p>Windows security tool that detects man-in-the-middle attacks on your network. Beta.</p>
@@ -59,8 +71,6 @@
       <img src="https://img.shields.io/badge/Security-DC2626?logo=letsencrypt&logoColor=white" alt="Security">
       <img src="https://img.shields.io/github/stars/mcozcan/M.I.T.M-ATTACK-DEFENDER-BETA-VERSION-?label=stars" alt="Stars"></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>📊 <a href="https://github.com/mcozcan/binance-auto-select-and-trade-bot">Binance Auto Trade Bot</a></h3>
       <p>Python bot that scans the market, picks coins automatically and places trades on Binance.</p>
@@ -68,14 +78,6 @@
       <p><img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/Binance%20API-F0B90B?logo=binance&logoColor=black" alt="Binance API">
       <img src="https://img.shields.io/github/stars/mcozcan/binance-auto-select-and-trade-bot?label=stars" alt="Stars"></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 <a href="https://github.com/mcozcan/Laravel9-E-Commerce-Web-Site">Laravel 9 E-Commerce</a></h3>
-      <p>Full e-commerce web site built with Laravel 9 and PHP: catalogue, cart and admin side.</p>
-      <p>🇹🇷 Laravel 9 ile uçtan uca e-ticaret sitesi.</p>
-      <p><img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white" alt="Laravel">
-      <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white" alt="PHP">
-      <img src="https://img.shields.io/github/stars/mcozcan/Laravel9-E-Commerce-Web-Site?label=stars" alt="Stars"></p>
     </td>
   </tr>
 </table>
@@ -87,6 +89,7 @@
 
 | Project | Stack | What it is |
 |---|---|---|
+| [Laravel9-E-Commerce-Web-Site](https://github.com/mcozcan/Laravel9-E-Commerce-Web-Site) | ![Laravel](https://img.shields.io/badge/-Laravel%209-FF2D20?logo=laravel&logoColor=white) | Full e-commerce site with Laravel 9 and PHP |
 | [e-commarce-asp](https://github.com/mcozcan/e-commarce-asp) | ![C#](https://img.shields.io/badge/-ASP.NET%20Core-512BD4?logo=dotnet&logoColor=white) | E-commerce with ASP.NET Core |
 | [hotel-booking-system](https://github.com/mcozcan/hotel-booking-system) | ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white) | Hotel booking system |
 | [php-youtube-download-mp3-or-mp4](https://github.com/mcozcan/php-youtube-download-mp3-or-mp4) | ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white) | YouTube to MP3 / MP4 downloader |
@@ -140,7 +143,7 @@ the whole stack. Systems code in **Rust and C/C++**, desktop apps in **C# / .NET
 in **Python**, web platforms in **PHP (Laravel, Symfony) and JavaScript**. I'm also an **expert AI user**: I build with
 LLMs and multi-agent workflows every day, from code generation and review to log analysis and release automation,
 which lets me move fast in any codebase. Recently that meant tuning the GPU memory of an Xbox compatibility layer in Rust,
-shipping a .NET subtitle translator and a native macOS system monitor in the same week.
+shipping a subtitle translator for both Windows and Mac and a native macOS system monitor.
 
 - 🎓 Computer Engineering at **Karabük University**, based in **Ankara**
 - 🧩 **Any language, any platform:** Windows, macOS, Linux, web, cloud (AWS)
