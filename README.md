@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0f172a,35:1e3a8a,70:7c3aed,100:db2777&section=header&text=Mehmet%20Can%20%C3%96zcan&fontSize=56&fontColor=ffffff&fontAlignY=40&animation=fadeIn&stroke=a5b4fc&strokeWidth=1&desc=Polyglot%20Developer%20%E2%80%A2%20AI%20Power%20User%20%E2%80%A2%20Game%20Tools%20%26%20Performance&descAlignY=64&descSize=20" alt="Mehmet Can Özcan" width="100%">
+  <img src="assets/banner.svg" alt="Mehmet Can Özcan — Polyglot Developer, AI Power User, Game Tools &amp; Performance" width="100%">
 </p>
 
 <p align="center">
@@ -65,6 +65,50 @@
   </tr>
 </table>
 
+## 🗂️ More projects · Diğer projeler
+
+<details open>
+<summary><b>🌐 Web & e-commerce</b></summary>
+
+| Project | Stack | What it is |
+|---|---|---|
+| [Laravel9 E-Commerce Web Site](https://github.com/mcozcan/Laravel9-E-Commerce-Web-Site) | ![PHP](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white) | Full e-commerce site with Laravel 9 |
+| [e-commarce-asp](https://github.com/mcozcan/e-commarce-asp) | ![C#](https://img.shields.io/badge/-ASP.NET%20Core-512BD4?logo=dotnet&logoColor=white) | E-commerce with ASP.NET Core |
+| [hotel-booking-system](https://github.com/mcozcan/hotel-booking-system) | ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white) | Hotel booking system |
+| [php-youtube-download-mp3-or-mp4](https://github.com/mcozcan/php-youtube-download-mp3-or-mp4) | ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white) | YouTube to MP3 / MP4 downloader |
+| [php-rock-paper-scissors](https://github.com/mcozcan/php-rock-paper-scissors) | ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white) | Rock-paper-scissors game in PHP |
+
+</details>
+
+<details open>
+<summary><b>🤖 Automation, bots & data</b></summary>
+
+| Project | Stack | What it is |
+|---|---|---|
+| [binance-auto-select-and-trade-bot](https://github.com/mcozcan/binance-auto-select-and-trade-bot) | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) | Binance bot that picks and trades coins automatically |
+| [Cryptocurrency-Analysis-Program](https://github.com/mcozcan/Cryptocurrency-Analysis-Program) | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) | Cryptocurrency analysis tool |
+| [whatsapp-auto-endless--messages](https://github.com/mcozcan/whatsapp-auto-endless--messages) | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) | WhatsApp message automation |
+| [python-city-weather](https://github.com/mcozcan/python-city-weather) | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) | City weather program |
+| [track-phone](https://github.com/mcozcan/track-phone) | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) | Phone-number information lookup |
+| [Brave-BAT-Miner](https://github.com/mcozcan/Brave-BAT-Miner) | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) | Automates earning BAT tokens with the Brave browser |
+
+</details>
+
+<details open>
+<summary><b>🛡️ Desktop, security & systems</b></summary>
+
+| Project | Stack | What it is |
+|---|---|---|
+| [M.I.T.M Attack Defender](https://github.com/mcozcan/M.I.T.M-ATTACK-DEFENDER-BETA-VERSION-) | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) | Detects man-in-the-middle attacks (beta) |
+| [CTF-Question-App](https://github.com/mcozcan/CTF-Question-App) | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) | Capture-the-flag question app |
+| [Dining-Hall-Automation](https://github.com/mcozcan/Dining-Hall-Automation) | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) | Dining hall management (C#), also in [C++](https://github.com/mcozcan/Dining-Hall-Automation-With-C) |
+| [C-ATM-DEMO](https://github.com/mcozcan/C-ATM-DEMO) | ![C++](https://img.shields.io/badge/-C%2FC%2B%2B-00599C?logo=cplusplus&logoColor=white) | ATM demo in C |
+| [Aviator-Bet-Game](https://github.com/mcozcan/Aviator-Bet-Game) | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) | Aviator-style game |
+
+</details>
+
+<p align="center"><a href="https://github.com/mcozcan?tab=repositories"><img src="https://img.shields.io/badge/See%20all%20repositories-%E2%86%92-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="See all repositories"></a></p>
+
 ## 🤝 Open-source contributions · Açık kaynak katkıları
 
 Memory and stability work for [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA), measured on an RTX 5070 12 GB:
@@ -126,10 +170,6 @@ shipping a .NET subtitle translator and a native macOS system monitor in the sam
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=mcozcan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies">
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0ea5e9&height=110&section=footer" alt="" width="100%">
 </p>
 
 <p align="center">

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Mehmet Can Özcan — Polyglot Developer, AI Power User, Game Tools and Performance">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="45%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#3b0764"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#db2777" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#db2777" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fbcfe8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#a5b4fc" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <style>
+      .float { animation: float 6s ease-in-out infinite; }
+      .float2 { animation: float 8s ease-in-out infinite reverse; }
+      .pulse { animation: pulse 3s ease-in-out infinite; }
+      .fade { animation: fade 1.6s ease-out both; }
+      .fade2 { animation: fade 1.6s ease-out 0.4s both; }
+      .fade3 { animation: fade 1.6s ease-out 0.8s both; }
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+      @keyframes pulse { 0%,100% { opacity: .35; } 50% { opacity: .9; } }
+      @keyframes fade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+      text { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <ellipse cx="600" cy="130" rx="520" ry="170" fill="url(#glow)"/>
+
+  <!-- circuit / node decoration -->
+  <g stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M60 70 H170 L200 100 H260"/>
+    <path d="M60 210 H130 L160 180 H230"/>
+    <path d="M1140 60 H1030 L1000 90 H940"/>
+    <path d="M1140 220 H1060 L1030 190 H960"/>
+  </g>
+  <g fill="#38bdf8">
+    <circle class="pulse" cx="260" cy="100" r="4"/>
+    <circle class="pulse" cx="230" cy="180" r="4" style="animation-delay:.8s"/>
+    <circle class="pulse" cx="940" cy="90" r="4" style="animation-delay:1.4s"/>
+    <circle class="pulse" cx="960" cy="190" r="4" style="animation-delay:2s"/>
+  </g>
+
+  <!-- floating code glyphs -->
+  <g class="float" fill="#a5b4fc" fill-opacity="0.55">
+    <text class="mono" x="95" y="135" font-size="26">&lt;/&gt;</text>
+    <text class="mono" x="1060" y="150" font-size="24">{ }</text>
+  </g>
+  <g class="float2" fill="#f9a8d4" fill-opacity="0.5">
+    <text class="mono" x="150" y="255" font-size="18">fn main()</text>
+    <text class="mono" x="985" y="265" font-size="18">AI ▸ agents</text>
+  </g>
+
+  <!-- name and tagline -->
+  <text class="fade" x="600" y="128" text-anchor="middle" font-size="64" font-weight="800" fill="url(#name)" letter-spacing="1">Mehmet Can Özcan</text>
+  <text class="fade2" x="600" y="172" text-anchor="middle" font-size="22" font-weight="600" fill="#c7d2fe" letter-spacing="2">POLYGLOT DEVELOPER  •  AI POWER USER  •  GAME TOOLS &amp; PERFORMANCE</text>
+  <g class="fade3">
+    <rect x="455" y="192" width="290" height="34" rx="17" fill="#0ea5e9" fill-opacity="0.15" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="600" y="215" text-anchor="middle" font-size="16" fill="#e0f2fe" class="mono">mcozcan.com  ·  Ankara, TR</text>
+  </g>
+
+  <!-- waves -->
+  <path d="M0 255 C 200 225, 400 285, 600 255 S 1000 225, 1200 255 V300 H0Z" fill="url(#wave1)"/>
+  <path d="M0 270 C 250 300, 450 245, 700 270 S 1050 300, 1200 270 V300 H0Z" fill="url(#wave2)"/>
+</svg>
