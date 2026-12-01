@@ -1,26 +1,125 @@
-# 💫 About Me:
-- 🔭 I’m currently working on **PHP Laravel - Network Marketing - E-commerce - ERP Systems**<br><br>- 🌱 I’m currently learning **ASP.Net**<br><br>- 👯 I’m looking to collaborate on [Nightmare in Kbu](https://darkongames.com)<br><br>- 👨‍💻 All of my projects are available at [www.mcozcan.com](www.mcozcan.com)<br><br>- 📫 How to reach me **mcozcan@outlook.com.tr**<br>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=180&section=header&text=Mehmet%20Can%20%C3%96zcan&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Developer%20%E2%80%A2%20Game%20tools%20%E2%80%A2%20Open%20source&descAlignY=58&descSize=18" alt="Mehmet Can Özcan" width="100%">
+</p>
 
+<p align="center">
+  <a href="https://www.mcozcan.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Polyglot+developer+%E2%80%94+any+language%2C+any+platform;Rust+%E2%80%A2+C+%2F+C%2B%2B+%E2%80%A2+C%23+%E2%80%A2+Swift+%E2%80%A2+Python+%E2%80%A2+PHP+%E2%80%A2+JS;From+GPU+memory+tuning+to+web+platforms;Game+tools%2C+desktop+apps%2C+web+%26+automation;All+projects+at+mcozcan.com" alt="Typing intro"></a>
+</p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/mcozcan) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mcozcan0) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mcozcan) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=for-the-badge&logo=symfony&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=mcozcan&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=mcozcan&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mcozcan&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=mcozcan&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=mcozcan&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-
+<p align="center">
+  <a href="https://www.mcozcan.com"><img src="https://img.shields.io/badge/Website-mcozcan.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://linkedin.com/in/mcozcan"><img src="https://img.shields.io/badge/LinkedIn-mcozcan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://instagram.com/mcozcan0"><img src="https://img.shields.io/badge/Instagram-mcozcan0-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://discord.gg/mcozcan"><img src="https://img.shields.io/badge/Discord-mcozcan-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="mailto:mcozcan@outlook.com.tr"><img src="https://img.shields.io/badge/Email-mcozcan%40outlook.com.tr-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=mcozcan&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Latest projects · Son projeler
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛳️ <a href="https://github.com/mcozcan/PortMC-VI">PortMC VI</a></h3>
+      <p>A tuned, <b>stability-focused</b> build of the open-source Xbox Series compatibility layer
+      <a href="https://github.com/trustno1-coder/VIctory-NVIDIA">VIctory-NVIDIA</a>, built and tested on a Ryzen 5 9600X + RTX 5070 12 GB:
+      fewer crashes and video-memory overflows on 12 GB cards.</p>
+      <p>🇹🇷 RTX 5070 / 12 GB kartlar için kararlılık odaklı derleme.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
+        <img src="https://img.shields.io/badge/DirectX%2012-107C10?logo=xbox&logoColor=white" alt="D3D12">
+        <img src="https://img.shields.io/badge/DLSS-76B900?logo=nvidia&logoColor=white" alt="DLSS">
+        <a href="https://github.com/mcozcan/PortMC-VI/releases"><img src="https://img.shields.io/github/downloads/mcozcan/PortMC-VI/total?label=downloads" alt="Downloads"></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 <a href="https://github.com/mcozcan/game-subtitle-translator">Game Subtitle Translator</a></h3>
+      <p>Live on-screen subtitle translation for <b>any</b> Windows game or video player: Windows OCR + Google Translate,
+      any target language, a modern settings window, region picker and one-click updates.</p>
+      <p>🇹🇷 Türkçe oyun çeviri programı: oyun altyazılarını oynarken anında Türkçeye çevirir.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#">
+        <img src="https://img.shields.io/badge/.NET%209-512BD4?logo=dotnet&logoColor=white" alt=".NET 9">
+        <img src="https://img.shields.io/badge/OCR-Windows-0078D6?logo=windows&logoColor=white" alt="OCR">
+        <a href="https://github.com/mcozcan/game-subtitle-translator/releases"><img src="https://img.shields.io/github/downloads/mcozcan/game-subtitle-translator/total?label=downloads" alt="Downloads"></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📈 <a href="https://github.com/mcozcan/SystemPulse">SystemPulse</a></h3>
+      <p>Free native system monitor for macOS: CPU, memory, GPU, temperature, network, disk and battery in your menu bar.
+      Apple Silicon + Intel.</p>
+      <p>🇹🇷 Mac için ücretsiz sistem monitörü.</p>
+      <p><img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
+      <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" alt="macOS"></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌡️ <a href="https://github.com/mcozcan/Gamepower-HeatSync-ArrowFix">HeatSync ArrowFix</a></h3>
+      <p>Fix for the GAMEPOWER HeatSync A-RGB LCD cooler: the arrows on the display follow the real CPU/GPU temperatures.</p>
+      <p>🇹🇷 Oklar gerçek CPU/GPU sıcaklığına göre durur.</p>
+      <p><img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#">
+      <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white" alt="Windows"></p>
+    </td>
+  </tr>
+</table>
+
+## 🤝 Open-source contributions · Açık kaynak katkıları
+
+Memory and stability work for [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA), measured on an RTX 5070 12 GB:
+
+| Pull request | What it does |
+|---|---|
+| [#4580](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4580) | Sampled eviction under pressure: frees unread bindless textures only when the card is full, so new textures stop waiting at their small levels |
+| [#4579](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4579) | Snapshot fallback in pool-sized pieces instead of ending the run at the commit limit |
+| [#4581](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4581) | Texture compaction: empties mostly empty texture blocks when the card or the PC is short of memory (draft) |
+
+## 💫 About me · Hakkımda
+
+I'm a **polyglot developer**: I don't stick to one language, I pick the right tool for the job and work across
+the whole stack. Systems code in **Rust and C/C++**, desktop apps in **C# / .NET** and **Swift**, automation and data
+in **Python**, web platforms in **PHP (Laravel, Symfony) and JavaScript**. Recently that meant tuning the GPU memory of
+an Xbox compatibility layer in Rust, shipping a .NET subtitle translator and a native macOS system monitor in the same week.
+
+- 🎓 Computer Engineering at **Karabük University**, based in **Ankara**
+- 🧩 **Any language, any platform:** Windows, macOS, Linux, web, cloud (AWS)
+- 🎮 **Game tools & performance:** emulation tuning, overlays, hardware fixes
+- 🌐 **Web & business:** e-commerce, ERP and network-marketing systems with Laravel
+- 🤖 **Automation:** bots, data analysis, trading and messaging tools in Python
+- 👯 Looking to collaborate on [Nightmare in Kbu](https://darkongames.com)
+- 👨‍💻 All of my projects: [www.mcozcan.com](https://www.mcozcan.com)
+
+> 🇹🇷 **Her dilde ve her platformda çalışan bir geliştiriciyim.** Tek bir dile bağlı kalmıyorum; işe en uygun
+> dili seçiyorum: sistem tarafında Rust ve C/C++, masaüstünde C#/.NET ve Swift, otomasyonda Python, web'de PHP ve
+> JavaScript. Oyun araçlarından e-ticaret ve ERP sistemlerine kadar uçtan uca proje geliştiriyorum.
+
+## 💻 Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=rust,cs,dotnet,cpp,c,swift,python,php,laravel,symfony,js,html,css,mysql,sqlite,aws,nginx,apache,linux,windows,git,github,vscode&perline=12" alt="Tech stack">
+</p>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mcozcan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mcozcan&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages">
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mcozcan&theme=tokyonight&hide_border=true" alt="Streak">
+</p>
+
+## 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mcozcan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies">
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0ea5e9&height=110&section=footer" alt="" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=mcozcan&icon=0&color=0" alt="Visitors"></a>
+</p>
