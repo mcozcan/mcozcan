@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=180&section=header&text=Mehmet%20Can%20%C3%96zcan&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Developer%20%E2%80%A2%20Game%20tools%20%E2%80%A2%20Open%20source&descAlignY=58&descSize=18" alt="Mehmet Can Özcan" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0f172a,35:1e3a8a,70:7c3aed,100:db2777&section=header&text=Mehmet%20Can%20%C3%96zcan&fontSize=56&fontColor=ffffff&fontAlignY=40&animation=fadeIn&stroke=a5b4fc&strokeWidth=1&desc=Polyglot%20Developer%20%E2%80%A2%20AI%20Power%20User%20%E2%80%A2%20Game%20Tools%20%26%20Performance&descAlignY=64&descSize=20" alt="Mehmet Can Özcan" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.mcozcan.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Polyglot+developer+%E2%80%94+any+language%2C+any+platform;Rust+%E2%80%A2+C+%2F+C%2B%2B+%E2%80%A2+C%23+%E2%80%A2+Swift+%E2%80%A2+Python+%E2%80%A2+PHP+%E2%80%A2+JS;From+GPU+memory+tuning+to+web+platforms;Game+tools%2C+desktop+apps%2C+web+%26+automation;All+projects+at+mcozcan.com" alt="Typing intro"></a>
+  <a href="https://www.mcozcan.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Polyglot+developer+%E2%80%94+any+language%2C+any+platform;AI-assisted+development+%26+LLM+agent+workflows;Rust+%E2%80%A2+C+%2F+C%2B%2B+%E2%80%A2+C%23+%E2%80%A2+Swift+%E2%80%A2+Python+%E2%80%A2+PHP+%E2%80%A2+JS;From+GPU+memory+tuning+to+web+platforms;Game+tools%2C+desktop+apps%2C+web+%26+automation;All+projects+at+mcozcan.com" alt="Typing intro"></a>
 </p>
 
 <p align="center">
@@ -79,11 +79,14 @@ Memory and stability work for [trustno1-coder/VIctory-NVIDIA](https://github.com
 
 I'm a **polyglot developer**: I don't stick to one language, I pick the right tool for the job and work across
 the whole stack. Systems code in **Rust and C/C++**, desktop apps in **C# / .NET** and **Swift**, automation and data
-in **Python**, web platforms in **PHP (Laravel, Symfony) and JavaScript**. Recently that meant tuning the GPU memory of
-an Xbox compatibility layer in Rust, shipping a .NET subtitle translator and a native macOS system monitor in the same week.
+in **Python**, web platforms in **PHP (Laravel, Symfony) and JavaScript**. I'm also an **expert AI user**: I build with
+LLMs and multi-agent workflows every day, from code generation and review to log analysis and release automation,
+which lets me move fast in any codebase. Recently that meant tuning the GPU memory of an Xbox compatibility layer in Rust,
+shipping a .NET subtitle translator and a native macOS system monitor in the same week.
 
 - 🎓 Computer Engineering at **Karabük University**, based in **Ankara**
 - 🧩 **Any language, any platform:** Windows, macOS, Linux, web, cloud (AWS)
+- 🧠 **AI expert:** LLM-powered development, multi-agent workflows, prompt engineering, AI code review and automation
 - 🎮 **Game tools & performance:** emulation tuning, overlays, hardware fixes
 - 🌐 **Web & business:** e-commerce, ERP and network-marketing systems with Laravel
 - 🤖 **Automation:** bots, data analysis, trading and messaging tools in Python
@@ -92,13 +95,22 @@ an Xbox compatibility layer in Rust, shipping a .NET subtitle translator and a n
 
 > 🇹🇷 **Her dilde ve her platformda çalışan bir geliştiriciyim.** Tek bir dile bağlı kalmıyorum; işe en uygun
 > dili seçiyorum: sistem tarafında Rust ve C/C++, masaüstünde C#/.NET ve Swift, otomasyonda Python, web'de PHP ve
-> JavaScript. Oyun araçlarından e-ticaret ve ERP sistemlerine kadar uçtan uca proje geliştiriyorum.
+> JavaScript. **Yapay zekâ kullanımında uzmanım:** LLM'ler ve çoklu ajan iş akışlarıyla kod yazma, inceleme, log
+> analizi ve yayın süreçlerini hızlandırıyorum. Oyun araçlarından e-ticaret ve ERP sistemlerine kadar uçtan uca proje
+> geliştiriyorum.
 
 ## 💻 Tech stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=rust,cs,dotnet,cpp,c,swift,python,php,laravel,symfony,js,html,css,mysql,sqlite,aws,nginx,apache,linux,windows,git,github,vscode&perline=12" alt="Tech stack">
 </p>
+
+**AI toolkit:**
+<img src="https://img.shields.io/badge/LLM%20agents-7C3AED?style=flat-square&logo=probot&logoColor=white" alt="LLM agents">
+<img src="https://img.shields.io/badge/Prompt%20engineering-DB2777?style=flat-square&logo=openaigym&logoColor=white" alt="Prompt engineering">
+<img src="https://img.shields.io/badge/AI%20code%20review-1E3A8A?style=flat-square&logo=githubcopilot&logoColor=white" alt="AI code review">
+<img src="https://img.shields.io/badge/Multi--agent%20workflows-0EA5E9?style=flat-square&logo=databricks&logoColor=white" alt="Multi-agent workflows">
+<img src="https://img.shields.io/badge/Local%20LLMs-0F172A?style=flat-square&logo=ollama&logoColor=white" alt="Local LLMs">
 
 ## 📊 GitHub stats
 
