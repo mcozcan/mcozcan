@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Mehmet Can Özcan — Polyglot Developer, AI Power User, Game Tools &amp; Performance" width="100%">
+  <img src="assets/banner.svg" alt="mcozcan — Polyglot Developer, AI Power User, Game Tools &amp; Performance" width="100%">
 </p>
 
 <p align="center">
