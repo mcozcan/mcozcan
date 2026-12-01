@@ -21,17 +21,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛳️ <a href="https://github.com/mcozcan/PortMC-VI">PortMC VI</a></h3>
-      <p>A tuned, <b>stability-focused</b> build of the open-source Xbox Series compatibility layer
-      <a href="https://github.com/trustno1-coder/VIctory-NVIDIA">VIctory-NVIDIA</a>, built and tested on a Ryzen 5 9600X + RTX 5070 12 GB:
-      fewer crashes and video-memory overflows on 12 GB cards.</p>
-      <p>🇹🇷 RTX 5070 / 12 GB kartlar için kararlılık odaklı derleme.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
-        <img src="https://img.shields.io/badge/DirectX%2012-107C10?logo=xbox&logoColor=white" alt="D3D12">
-        <img src="https://img.shields.io/badge/DLSS-76B900?logo=nvidia&logoColor=white" alt="DLSS">
-        <a href="https://github.com/mcozcan/PortMC-VI/releases"><img src="https://img.shields.io/github/downloads/mcozcan/PortMC-VI/total?label=downloads" alt="Downloads"></a>
-      </p>
+      <h3>📈 <a href="https://github.com/mcozcan/SystemPulse">SystemPulse</a></h3>
+      <p>Free native system monitor for macOS: CPU, memory, GPU, temperature, network, disk and battery in your menu bar,
+      plus disk cleanup, startup items and self-updates. Apple Silicon + Intel, also on Homebrew.</p>
+      <p>🇹🇷 Mac için ücretsiz sistem monitörü ve temizlik aracı.</p>
+      <p><img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
+      <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" alt="macOS">
+      <a href="https://github.com/mcozcan/SystemPulse/releases"><img src="https://img.shields.io/github/downloads/mcozcan/SystemPulse/total?label=downloads" alt="Downloads"></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/mcozcan/game-subtitle-translator">Game Subtitle Translator</a></h3>
@@ -48,21 +44,20 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/mcozcan/SystemPulse">SystemPulse</a></h3>
-      <p>Free native system monitor for macOS: CPU, memory, GPU, temperature, network, disk and battery in your menu bar.
-      Apple Silicon + Intel.</p>
-      <p>🇹🇷 Mac için ücretsiz sistem monitörü.</p>
-      <p><img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
-      <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" alt="macOS">
-      <a href="https://github.com/mcozcan/SystemPulse/releases"><img src="https://img.shields.io/github/downloads/mcozcan/SystemPulse/total?label=downloads" alt="Downloads"></a></p>
-    </td>
-    <td width="50%" valign="top">
       <h3>🌡️ <a href="https://github.com/mcozcan/Gamepower-HeatSync-ArrowFix">HeatSync ArrowFix</a></h3>
       <p>Fix for the GAMEPOWER HeatSync A-RGB LCD cooler: the arrows on the display follow the real CPU/GPU temperatures.</p>
       <p>🇹🇷 Oklar gerçek CPU/GPU sıcaklığına göre durur.</p>
       <p><img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#">
       <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white" alt="Windows">
       <a href="https://github.com/mcozcan/Gamepower-HeatSync-ArrowFix/releases"><img src="https://img.shields.io/github/downloads/mcozcan/Gamepower-HeatSync-ArrowFix/total?label=downloads" alt="Downloads"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/mcozcan/M.I.T.M-ATTACK-DEFENDER-BETA-VERSION-">M.I.T.M Attack Defender</a></h3>
+      <p>Windows security tool that detects man-in-the-middle attacks on your network. Beta.</p>
+      <p>🇹🇷 Ağınızdaki ortadaki adam (MITM) saldırılarını tespit eden güvenlik aracı.</p>
+      <p><img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#">
+      <img src="https://img.shields.io/badge/Security-DC2626?logo=letsencrypt&logoColor=white" alt="Security">
+      <img src="https://img.shields.io/github/stars/mcozcan/M.I.T.M-ATTACK-DEFENDER-BETA-VERSION-?label=stars" alt="Stars"></p>
     </td>
   </tr>
   <tr>
@@ -118,7 +113,6 @@
 
 | Project | Stack | What it is |
 |---|---|---|
-| [M.I.T.M Attack Defender](https://github.com/mcozcan/M.I.T.M-ATTACK-DEFENDER-BETA-VERSION-) | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) | Detects man-in-the-middle attacks (beta) |
 | [CTF-Question-App](https://github.com/mcozcan/CTF-Question-App) | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) | Capture-the-flag question app |
 | [Dining-Hall-Automation](https://github.com/mcozcan/Dining-Hall-Automation) | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) | Dining hall management (C#), also in [C++](https://github.com/mcozcan/Dining-Hall-Automation-With-C) |
 | [C-ATM-DEMO](https://github.com/mcozcan/C-ATM-DEMO) | ![C++](https://img.shields.io/badge/-C%2FC%2B%2B-00599C?logo=cplusplus&logoColor=white) | ATM demo in C |
