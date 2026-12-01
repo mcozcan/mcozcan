@@ -53,14 +53,34 @@
       Apple Silicon + Intel.</p>
       <p>🇹🇷 Mac için ücretsiz sistem monitörü.</p>
       <p><img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
-      <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" alt="macOS"></p>
+      <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" alt="macOS">
+      <a href="https://github.com/mcozcan/SystemPulse/releases"><img src="https://img.shields.io/github/downloads/mcozcan/SystemPulse/total?label=downloads" alt="Downloads"></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🌡️ <a href="https://github.com/mcozcan/Gamepower-HeatSync-ArrowFix">HeatSync ArrowFix</a></h3>
       <p>Fix for the GAMEPOWER HeatSync A-RGB LCD cooler: the arrows on the display follow the real CPU/GPU temperatures.</p>
       <p>🇹🇷 Oklar gerçek CPU/GPU sıcaklığına göre durur.</p>
       <p><img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#">
-      <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white" alt="Windows"></p>
+      <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white" alt="Windows">
+      <a href="https://github.com/mcozcan/Gamepower-HeatSync-ArrowFix/releases"><img src="https://img.shields.io/github/downloads/mcozcan/Gamepower-HeatSync-ArrowFix/total?label=downloads" alt="Downloads"></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/mcozcan/binance-auto-select-and-trade-bot">Binance Auto Trade Bot</a></h3>
+      <p>Python bot that scans the market, picks coins automatically and places trades on Binance.</p>
+      <p>🇹🇷 Coin seçip otomatik alım-satım yapan Binance botu.</p>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Binance%20API-F0B90B?logo=binance&logoColor=black" alt="Binance API">
+      <img src="https://img.shields.io/github/stars/mcozcan/binance-auto-select-and-trade-bot?label=stars" alt="Stars"></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛒 <a href="https://github.com/mcozcan/Laravel9-E-Commerce-Web-Site">Laravel 9 E-Commerce</a></h3>
+      <p>Full e-commerce web site built with Laravel 9 and PHP: catalogue, cart and admin side.</p>
+      <p>🇹🇷 Laravel 9 ile uçtan uca e-ticaret sitesi.</p>
+      <p><img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white" alt="Laravel">
+      <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white" alt="PHP">
+      <img src="https://img.shields.io/github/stars/mcozcan/Laravel9-E-Commerce-Web-Site?label=stars" alt="Stars"></p>
     </td>
   </tr>
 </table>
@@ -72,7 +92,6 @@
 
 | Project | Stack | What it is |
 |---|---|---|
-| [Laravel9 E-Commerce Web Site](https://github.com/mcozcan/Laravel9-E-Commerce-Web-Site) | ![PHP](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white) | Full e-commerce site with Laravel 9 |
 | [e-commarce-asp](https://github.com/mcozcan/e-commarce-asp) | ![C#](https://img.shields.io/badge/-ASP.NET%20Core-512BD4?logo=dotnet&logoColor=white) | E-commerce with ASP.NET Core |
 | [hotel-booking-system](https://github.com/mcozcan/hotel-booking-system) | ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white) | Hotel booking system |
 | [php-youtube-download-mp3-or-mp4](https://github.com/mcozcan/php-youtube-download-mp3-or-mp4) | ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white) | YouTube to MP3 / MP4 downloader |
@@ -85,12 +104,12 @@
 
 | Project | Stack | What it is |
 |---|---|---|
-| [binance-auto-select-and-trade-bot](https://github.com/mcozcan/binance-auto-select-and-trade-bot) | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) | Binance bot that picks and trades coins automatically |
 | [Cryptocurrency-Analysis-Program](https://github.com/mcozcan/Cryptocurrency-Analysis-Program) | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) | Cryptocurrency analysis tool |
 | [whatsapp-auto-endless--messages](https://github.com/mcozcan/whatsapp-auto-endless--messages) | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) | WhatsApp message automation |
 | [python-city-weather](https://github.com/mcozcan/python-city-weather) | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) | City weather program |
 | [track-phone](https://github.com/mcozcan/track-phone) | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) | Phone-number information lookup |
 | [Brave-BAT-Miner](https://github.com/mcozcan/Brave-BAT-Miner) | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) | Automates earning BAT tokens with the Brave browser |
+| [FreelancerAsistan](https://github.com/mcozcan/FreelancerAsistan) | ![Tool](https://img.shields.io/badge/-Tool-0EA5E9) | Assistant tool for freelancers |
 
 </details>
 
@@ -104,6 +123,7 @@
 | [Dining-Hall-Automation](https://github.com/mcozcan/Dining-Hall-Automation) | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) | Dining hall management (C#), also in [C++](https://github.com/mcozcan/Dining-Hall-Automation-With-C) |
 | [C-ATM-DEMO](https://github.com/mcozcan/C-ATM-DEMO) | ![C++](https://img.shields.io/badge/-C%2FC%2B%2B-00599C?logo=cplusplus&logoColor=white) | ATM demo in C |
 | [Aviator-Bet-Game](https://github.com/mcozcan/Aviator-Bet-Game) | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) | Aviator-style game |
+| [VIctory-NVIDIA (fork)](https://github.com/mcozcan/VIctory-NVIDIA) | ![Rust](https://img.shields.io/badge/-Rust-000000?logo=rust&logoColor=white) | My fork of the Xbox Series compatibility layer, the base of my PRs |
 
 </details>
 
