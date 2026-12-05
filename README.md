@@ -21,6 +21,15 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>📋 <a href="https://github.com/mcozcan/ClipShelf">ClipShelf</a> <sup>NEW</sup></h3>
+      <p>Free clipboard history for macOS: everything you copy (text, images, file paths) in your menu bar.
+      Search, pin favourites, open anywhere with <b>⌃⌘V</b>. Private, five languages, self-updating.</p>
+      <p>🇹🇷 Mac için ücretsiz pano geçmişi: kopyaladığın her şey menü çubuğunda, Windows'taki Win+V gibi.</p>
+      <p><img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
+      <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" alt="macOS">
+      <a href="https://github.com/mcozcan/ClipShelf/releases"><img src="https://img.shields.io/github/downloads/mcozcan/ClipShelf/total?label=downloads" alt="Downloads"></a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3>🍎 <a href="https://github.com/mcozcan/subtitle-translator-mac">Subtitle Translator for Mac</a></h3>
       <p>Live on-screen subtitle translation for macOS: <b>series, movies, YouTube and games</b>. Apple Vision reads the subtitles,
       Google Translate translates them into any language, and the translation appears right over the original. Self-updating.</p>
@@ -30,6 +39,8 @@
       <img src="https://img.shields.io/badge/Vision%20OCR-7C83FF?logo=apple&logoColor=white" alt="Vision OCR">
       <a href="https://github.com/mcozcan/subtitle-translator-mac/releases"><img src="https://img.shields.io/github/downloads/mcozcan/subtitle-translator-mac/total?label=downloads" alt="Downloads"></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🪟 <a href="https://github.com/mcozcan/game-subtitle-translator">Subtitle Translator for Windows</a></h3>
       <p>Live on-screen subtitle translation for Windows: <b>series, movies, videos and games</b>. Windows OCR + Google Translate,
@@ -42,8 +53,6 @@
         <a href="https://github.com/mcozcan/game-subtitle-translator/releases"><img src="https://img.shields.io/github/downloads/mcozcan/game-subtitle-translator/total?label=downloads" alt="Downloads"></a>
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>📈 <a href="https://github.com/mcozcan/SystemPulse">SystemPulse</a></h3>
       <p>Free native system monitor for macOS: CPU, memory, GPU, temperature, network, disk and battery in your menu bar,
@@ -53,6 +62,8 @@
       <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" alt="macOS">
       <a href="https://github.com/mcozcan/SystemPulse/releases"><img src="https://img.shields.io/github/downloads/mcozcan/SystemPulse/total?label=downloads" alt="Downloads"></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🌡️ <a href="https://github.com/mcozcan/Gamepower-HeatSync-ArrowFix">HeatSync ArrowFix</a></h3>
       <p>Fix for the GAMEPOWER HeatSync A-RGB LCD cooler: the arrows on the display follow the real CPU/GPU temperatures.</p>
@@ -61,8 +72,6 @@
       <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white" alt="Windows">
       <a href="https://github.com/mcozcan/Gamepower-HeatSync-ArrowFix/releases"><img src="https://img.shields.io/github/downloads/mcozcan/Gamepower-HeatSync-ArrowFix/total?label=downloads" alt="Downloads"></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🛡️ <a href="https://github.com/mcozcan/M.I.T.M-ATTACK-DEFENDER-BETA-VERSION-">M.I.T.M Attack Defender</a></h3>
       <p>Windows security tool that detects man-in-the-middle attacks on your network. Beta.</p>
@@ -71,6 +80,8 @@
       <img src="https://img.shields.io/badge/Security-DC2626?logo=letsencrypt&logoColor=white" alt="Security">
       <img src="https://img.shields.io/github/stars/mcozcan/M.I.T.M-ATTACK-DEFENDER-BETA-VERSION-?label=stars" alt="Stars"></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>📊 <a href="https://github.com/mcozcan/binance-auto-select-and-trade-bot">Binance Auto Trade Bot</a></h3>
       <p>Python bot that scans the market, picks coins automatically and places trades on Binance.</p>
@@ -143,7 +154,7 @@ the whole stack. Systems code in **Rust and C/C++**, desktop apps in **C# / .NET
 in **Python**, web platforms in **PHP (Laravel, Symfony) and JavaScript**. I'm also an **expert AI user**: I build with
 LLMs and multi-agent workflows every day, from code generation and review to log analysis and release automation,
 which lets me move fast in any codebase. Recently that meant tuning the GPU memory of an Xbox compatibility layer in Rust,
-shipping a subtitle translator for both Windows and Mac and a native macOS system monitor.
+shipping a subtitle translator for both Windows and Mac, a native macOS system monitor and a clipboard manager.
 
 - 🎓 Computer Engineering at **Karabük University**, based in **Ankara**
 - 🧩 **Any language, any platform:** Windows, macOS, Linux, web, cloud (AWS)
