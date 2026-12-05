@@ -71,7 +71,7 @@
       <p><img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
       <img src="https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=white" alt="Tauri">
       <img src="https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-0b1020" alt="macOS, Windows, Linux">
-      <a href="https://github.com/mcozcan/ByteBroom/releases"><img src="https://img.shields.io/github/downloads/mcozcan/ByteBroom/total?label=downloads" alt="Downloads"></a></p>
+      <a href="https://github.com/mcozcan/ByteBroom/releases"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmcozcan%2Fmcozcan%2Fmain%2Fstats%2Fbytebroom.json" alt="Downloads"></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>📋 <a href="https://github.com/mcozcan/ClipShelf">ClipShelf</a></h3>
@@ -93,7 +93,7 @@
       <img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
       <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-7C83FF" alt="Platforms">
-      <a href="https://github.com/mcozcan/SubTranslatorAllPlatform/releases"><img src="https://img.shields.io/github/downloads/mcozcan/SubTranslatorAllPlatform/total?label=downloads" alt="Downloads"></a></p>
+      <a href="https://github.com/mcozcan/SubTranslatorAllPlatform/releases"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmcozcan%2FSubTranslatorAllPlatform%2Fbadges%2Ftotal.json" alt="Downloads"></a></p>
     </td>
   </tr>
   <tr>
