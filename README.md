@@ -72,7 +72,7 @@
     <td width="50%" valign="top">
       <h3>📈 <a href="https://github.com/mcozcan/SystemPulse">SystemPulse</a></h3>
       <p>Free native system monitor for macOS: CPU, memory, GPU, temperature, network, disk and battery in your menu bar,
-      plus disk cleanup, startup items and self-updates. Apple Silicon + Intel, also on Homebrew.</p>
+      plus startup item switches and self-updates. Disk cleanup is one click away in its sister app ByteBroom. Apple Silicon + Intel, also on Homebrew.</p>
       <p>🇹🇷 Mac için ücretsiz sistem monitörü ve temizlik aracı.</p>
       <p><img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
       <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" alt="macOS">
