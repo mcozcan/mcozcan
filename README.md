@@ -16,6 +16,45 @@
 
 ---
 
+## 🌐 Live products · Canlı ürünlerim
+
+<p align="center"><img src="https://img.shields.io/badge/closed%20source-live%20products-334155?style=flat-square" alt="Closed source, live products"></p>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://koddas.com"><img src="assets/projects/koddas.jpg" alt="KODDAŞ"></a>
+      <h3>🧠 <a href="https://koddas.com">KODDAŞ</a> <sup>LAUNCH</sup></h3>
+      <p>Desktop <b>AI IDE</b> that runs Claude, ChatGPT, Gemini and local models as one team: a project manager splits the task,
+      workers code in parallel and a reviewer checks the result. No more hitting one model's limits.</p>
+      <p>🇹🇷 Yapay zekâ ekibinin patronu ol: tüm modeller tek ekipte, limitlere takılma.</p>
+      <p><img src="https://img.shields.io/badge/AI%20IDE-D2B281" alt="AI IDE">
+      <img src="https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-0b1020" alt="Windows, macOS, Linux">
+      <a href="https://koddas.com"><img src="https://img.shields.io/badge/koddas.com-visit-D2B281" alt="koddas.com"></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://kodumunhatasi.com"><img src="assets/projects/kodumunhatasi.jpg" alt="kodumunhatasi.com"></a>
+      <h3>🐞 <a href="https://kodumunhatasi.com">Kodumun Hatası</a></h3>
+      <p>Quiz, duel and community platform for developers: AI-made code quizzes, a daily puzzle, <b>1v1 coding duels</b>,
+      Elo leagues, badges, forum and blog. Keeps your skills sharp in the age of AI.</p>
+      <p>🇹🇷 Yapay zekâya kod yazdırmak seni köreltmesin: quiz, düello ve yazılımcı topluluğu.</p>
+      <p><img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white" alt="Laravel">
+      <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" alt="MySQL">
+      <a href="https://kodumunhatasi.com"><img src="https://img.shields.io/badge/kodumunhatasi.com-visit-3b82f6" alt="kodumunhatasi.com"></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://aiwaterfootprint.com"><img src="assets/projects/aiwater.jpg" alt="AI Water Footprint"></a>
+      <h3>💧 <a href="https://aiwaterfootprint.com">AI Water Footprint</a></h3>
+      <p>Live tracker of the <b>invisible cost of AI</b>: how much water and money the big AI models use worldwide,
+      with sources, real-time counters and a water-footprint calculator.</p>
+      <p>🇹🇷 Yapay zekânın görünmeyen maliyeti: dünya genelinde harcanan su ve para, canlı.</p>
+      <p><img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white" alt="Laravel">
+      <img src="https://img.shields.io/badge/Data%20analytics-10b981" alt="Data analytics">
+      <a href="https://aiwaterfootprint.com"><img src="https://img.shields.io/badge/aiwaterfootprint.com-visit-06b6d4" alt="aiwaterfootprint.com"></a></p>
+    </td>
+  </tr>
+</table>
+
 ## 🚀 Latest projects · Son projeler
 
 <p align="center">
