@@ -84,27 +84,16 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🍎 <a href="https://github.com/mcozcan/subtitle-translator-mac">Subtitle Translator for Mac</a></h3>
-      <p>Live on-screen subtitle translation for macOS: <b>series, movies, YouTube and games</b>. Apple Vision reads the subtitles,
-      Google Translate translates them into any language, and the translation appears right over the original. Self-updating.</p>
-      <p>🇹🇷 Mac için canlı altyazı çevirmeni: dizi, film ve oyun altyazılarını anında Türkçeye çevirir.</p>
-      <p><img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
-      <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" alt="macOS">
-      <img src="https://img.shields.io/badge/Vision%20OCR-7C83FF?logo=apple&logoColor=white" alt="Vision OCR">
-      <a href="https://github.com/mcozcan/subtitle-translator-mac/releases"><img src="https://img.shields.io/github/downloads/mcozcan/subtitle-translator-mac/total?label=downloads" alt="Downloads"></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🪟 <a href="https://github.com/mcozcan/game-subtitle-translator">Subtitle Translator for Windows</a></h3>
-      <p>Live on-screen subtitle translation for Windows: <b>series, movies, videos and games</b>. Windows OCR + Google Translate,
-      any target language, a modern settings window, region picker and one-click updates.</p>
-      <p>🇹🇷 Türkçe altyazı çevirici: dizi, film ve oyun altyazılarını anında Türkçeye çevirir.</p>
-      <p>
-        <img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#">
-        <img src="https://img.shields.io/badge/.NET%209-512BD4?logo=dotnet&logoColor=white" alt=".NET 9">
-        <img src="https://img.shields.io/badge/OCR-Windows-0078D6?logo=windows&logoColor=white" alt="OCR">
-        <a href="https://github.com/mcozcan/game-subtitle-translator/releases"><img src="https://img.shields.io/github/downloads/mcozcan/game-subtitle-translator/total?label=downloads" alt="Downloads"></a>
-      </p>
+    <td colspan="2" valign="top">
+      <h3>🌍 <a href="https://github.com/mcozcan/SubTranslatorAllPlatform">SubTranslator (Windows · macOS · Linux)</a></h3>
+      <p>Live on-screen subtitle translation for <b>every subtitled thing on your PC</b>: series, movies, YouTube, videos and games. It reads the subtitles on screen (Windows OCR, Apple Vision or Tesseract),
+      translates them with <b>Google Translate, DeepL, DeepSeek, Ollama (local AI) or any OpenAI-compatible AI</b> and shows the translation right over the original. Self-updating, with a "Check for updates" button.</p>
+      <p>🇹🇷 Windows, Mac ve Linux için canlı altyazı çevirmeni: dizi, film, video ve oyun altyazılarını anında istediğin dile çevirir (Google, DeepL, DeepSeek, Ollama, OpenAI uyumlu).</p>
+      <p><img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#">
+      <img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
+      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-7C83FF" alt="Platforms">
+      <a href="https://github.com/mcozcan/SubTranslatorAllPlatform/releases"><img src="https://img.shields.io/github/downloads/mcozcan/SubTranslatorAllPlatform/total?label=downloads" alt="Downloads"></a></p>
     </td>
   </tr>
   <tr>
@@ -207,7 +196,7 @@ the whole stack. Systems code in **Rust and C/C++**, desktop apps in **C# / .NET
 in **Python**, web platforms in **PHP (Laravel, Symfony) and JavaScript**. I'm also an **expert AI user**: I build with
 LLMs and multi-agent workflows every day, from code generation and review to log analysis and release automation,
 which lets me move fast in any codebase. Recently that meant tuning the GPU memory of an Xbox compatibility layer in Rust,
-shipping a subtitle translator for both Windows and Mac, a native macOS system monitor and a clipboard manager.
+shipping a subtitle translator for Windows, Mac and Linux, a native macOS system monitor and a clipboard manager.
 
 - 🎓 Computer Engineering at **Karabük University**, based in **Ankara**
 - 🧩 **Any language, any platform:** Windows, macOS, Linux, web, cloud (AWS)
