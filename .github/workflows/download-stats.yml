@@ -1,0 +1,30 @@
+# Refreshes the download badges in stats/ every 6 hours (and on demand).
+name: Download stats
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node .github/scripts/download-stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit when changed
+        run: |
+          git add stats
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update download stats"
+          git push
