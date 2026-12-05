@@ -80,7 +80,7 @@
       <p>🇹🇷 Mac için ücretsiz pano geçmişi: kopyaladığın her şey menü çubuğunda, Windows'taki Win+V gibi.</p>
       <p><img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
       <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" alt="macOS">
-      <a href="https://github.com/mcozcan/ClipShelf/releases"><img src="https://img.shields.io/github/downloads/mcozcan/ClipShelf/total?label=downloads" alt="Downloads"></a></p>
+      <a href="https://github.com/mcozcan/ClipShelf/releases"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmcozcan%2Fmcozcan%2Fmain%2Fstats%2Fclipshelf.json" alt="Downloads"></a></p>
     </td>
   </tr>
   <tr>
@@ -104,7 +104,7 @@
       <p>🇹🇷 Mac için ücretsiz sistem monitörü ve temizlik aracı.</p>
       <p><img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
       <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" alt="macOS">
-      <a href="https://github.com/mcozcan/SystemPulse/releases"><img src="https://img.shields.io/github/downloads/mcozcan/SystemPulse/total?label=downloads" alt="Downloads"></a></p>
+      <a href="https://github.com/mcozcan/SystemPulse/releases"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmcozcan%2Fmcozcan%2Fmain%2Fstats%2Fsystempulse.json" alt="Downloads"></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🌡️ <a href="https://github.com/mcozcan/Gamepower-HeatSync-ArrowFix">HeatSync ArrowFix</a></h3>
@@ -112,7 +112,7 @@
       <p>🇹🇷 Oklar gerçek CPU/GPU sıcaklığına göre durur.</p>
       <p><img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#">
       <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white" alt="Windows">
-      <a href="https://github.com/mcozcan/Gamepower-HeatSync-ArrowFix/releases"><img src="https://img.shields.io/github/downloads/mcozcan/Gamepower-HeatSync-ArrowFix/total?label=downloads" alt="Downloads"></a></p>
+      <a href="https://github.com/mcozcan/Gamepower-HeatSync-ArrowFix/releases"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmcozcan%2Fmcozcan%2Fmain%2Fstats%2Fgamepower-heatsync-arrowfix.json" alt="Downloads"></a></p>
     </td>
   </tr>
   <tr>
