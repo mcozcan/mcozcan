@@ -240,19 +240,8 @@ shipping a subtitle translator for both Windows and Mac, a native macOS system m
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mcozcan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mcozcan&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages">
+  <img src="assets/stats.svg" alt="GitHub stats: repositories, stars, downloads and top languages" width="748">
 </p>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mcozcan&theme=tokyonight&hide_border=true" alt="Streak">
-</p>
-
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mcozcan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies">
-</p>
-
-<p align="center">
-  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=mcozcan&icon=0&color=0" alt="Visitors"></a>
 </p>

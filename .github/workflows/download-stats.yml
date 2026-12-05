@@ -20,9 +20,12 @@ jobs:
       - run: node .github/scripts/download-stats.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
+      - run: node .github/scripts/profile-card.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Commit when changed
         run: |
-          git add stats
+          git add stats assets/stats.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
