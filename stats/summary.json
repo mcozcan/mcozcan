@@ -1,12 +1,12 @@
 {
-  "total": 127,
+  "total": 128,
   "perRepo": {
     "ByteBroom": 35,
     "ClipShelf": 4,
     "Gamepower-HeatSync-ArrowFix": 12,
     "subtitle-translator-mac": 2,
-    "SubTranslatorAllPlatform": 41,
+    "SubTranslatorAllPlatform": 42,
     "SystemPulse": 33
   },
-  "updated": "2026-12-19T21:21:45.223Z"
+  "updated": "2026-12-20T05:04:58.619Z"
 }
